@@ -1,6 +1,8 @@
+"""Write the winning late excuse string to entry.txt with /output fallback."""
+
 import os
 
-SENTENCE = "Stepped in dog shit right outside my door, washed my shoe, and now I'm questioning every life choice that led to today."
+SENTENCE = "Stepped in dog shit right outside my door, washed my shoe, and now I'm questioning every life choice leading to today."
 
 def main():
     target_dir = "/output"
